@@ -1,0 +1,338 @@
+/* 写首页的css样式 */
+.entry {
+    height: 500px;
+    background-color: #f5f5f5;
+}
+
+.entry .w {
+    height: 100%;
+    /* background: url(../uploads/banner1.png) no-repeat; */
+    position: relative;
+}
+
+.category {
+    width: 250px;
+    height: 500px;
+    background-color: rgba(0, 0, 0, .42);
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 999;
+}
+
+.category ul li {
+    display: flex;
+    padding: 0 14.43px 0 29px;
+    color: #fff;
+    height: 50px;
+    justify-content: space-between;
+    align-items: center;
+    /* line-height: 50px; */
+}
+
+.category ul li:hover {
+    background-color: #5EB69C;
+}
+
+.category ul li a {
+    color: #fff;
+    font-size: 14px;
+}
+
+.category ul li a:first-child {
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+.banner {
+    position: relative;
+}
+
+.banner .circle {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+}
+
+.banner .circle li {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, .5);
+    margin: 0 8px;
+    transition: all .1s;
+}
+
+.banner .circle li:hover {
+    box-shadow: 0 0 0 4px rgba(255, 255, 255, .5);
+    background-color: #fff;
+}
+
+.banner .prev,
+.banner .next {
+    position: absolute;
+    top: 50%;
+    width: 40px;
+    height: 60px;
+    background-color: rgba(0, 0, 0, .42);
+    margin-top: -30px;
+}
+
+.banner .prev i,
+.banner .next i {
+    font-size: 30px;
+    color: #fff;
+    line-height: 60px;
+    text-align: center;
+}
+
+
+.banner .next {
+    right: 0px;
+}
+
+.banner .prev {
+    left: 250px;
+}
+
+
+/* 好物物推荐部分 */
+.box-hd {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 115px;
+}
+
+.box-hd h2 {
+    font-size: 30px;
+    color: #333;
+}
+
+.box-hd h2 small {
+    font-size: 16px;
+    color: #A1A1A1;
+    margin-left: 35px;
+}
+
+.box-hd a {
+    font-size: 16px;
+    color: #A1A1A1;
+}
+
+.box-hd a i {
+    margin-left: 10px;
+}
+
+.box-bd ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+.box-bd ul li {
+    height: 404px;
+    width: 304px;
+    background-color: #EEF9F4;
+    text-align: center;
+}
+
+.box-bd ul li a {
+    display: block;
+    height: 100%;
+}
+
+.box-bd ul li img {
+    height: 304px;
+    width: 304px;
+}
+
+.box-bd ul li .title {
+    font-size: 20px;
+    color: #333;
+    margin: 18px 0 20px 0;
+    /* 超出文字用省略号替代 */
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.box-bd ul li .price {
+    font-size: 22px;
+    color: #AA2113;
+}
+
+.box-bd ul li .price span {
+    font-size: 18px;
+    color: #AA2113;
+}
+
+/* 人气推荐部分 */
+.hot .box-bd ul li {
+    background-color: #ffffff;
+    margin-bottom: 60px;
+}
+
+.hot .box-bd ul li a {
+    display: block;
+    height: 100%;
+}
+
+.hot .box-bd ul li .recommend {
+    font-size: 16px;
+    color: #A1A1A1;
+}
+
+/* 人气推荐部分 */
+.popular {
+    height: 500px;
+    background-color: #f5f5f5;
+    margin-bottom: 30px;
+}
+
+.popular .box-bd ul li img {
+    height: 100%;
+    width: 100%;
+}
+
+
+.popular .box-hd a:hover {
+    color: #5EB69C;
+}
+
+/* 生鲜 */
+.head {
+    height: 102px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.head h2 {
+    font-size: 30px;
+    color: #333;
+}
+
+.head-right ul {
+    display: flex;
+    gap: 15px;
+}
+
+.head-right ul .more {
+    font-size: 16px;
+    color: #A1A1A1;
+    margin-left: 65px;
+}
+
+.head-right ul a i {
+    margin-left: 12.5px;
+}
+
+.head-right ul li a {
+    font-size: 16px;
+    color: #333;
+    padding: 3px 8px;
+}
+
+.head-right ul li a:hover {
+    background-color: #5EB69C;
+    color: #fff;
+}
+
+
+.body {
+    display: flex;
+    justify-content: space-between;
+}
+
+.body-left {
+    width: 248px;
+    height: 610px;
+}
+
+.body-right {
+    width: 968px;
+    height: 610px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+.body-right li {
+    width: 242px;
+    height: 305px;
+    padding: 10px 21px 0;
+}
+
+.body-right li a {
+    height: 100%;
+    width: 100%;
+    line-height: 19px;
+}
+
+.body-right li a img {
+    height: 180px;
+    width: 200px;
+}
+
+.body-right li a .title {
+    font-size: 16px;
+    color: #333;
+    margin-top: 10px;
+}
+
+.body .body-right li a .price {
+    font-size: 22px;
+    color: #AA2113;
+    margin-top: 15px;
+}
+
+.body .body-right li a .price small {
+    font-size: 18px;
+    color: #AA2113;
+}
+
+/* 若文本经常需要加省略号，我们可以写一个公共的类 在需要的地方用复合标签即可 */
+.ellipsis {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.news {
+    margin-bottom: 30px;
+}
+
+.news ul {
+    display: flex;
+    gap: 12px;
+}
+
+.news ul li {
+    height: 355px;
+    flex: 1;
+}
+
+.news ul li .img {
+    width: 100%;
+}
+
+.news .con {
+    height: 67px;
+    padding: 0px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+    color: #666;
+}
+
+.news .con p {
+    font-size: 14px;
+    color: #333;
+}
+
+.news .con .like {
+    margin-right: 20px;
+}
